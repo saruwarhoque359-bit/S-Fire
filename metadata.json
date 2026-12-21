@@ -1,0 +1,6 @@
+{
+  "name": "AR Strike",
+  "description": "Mobile-first multiplayer real-life AR camera shooting and laser tag web app with live room sync, synthesized combat audio, and hit detection.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
